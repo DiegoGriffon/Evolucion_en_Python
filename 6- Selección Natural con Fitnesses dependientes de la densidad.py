@@ -50,7 +50,7 @@ for idx in range(generaciones):
   # Calcular las tasas de crecimiento ajustadas:
   Lambda_AA = 1.0 + R_AA * (1.0 - N_total / K_AA)
   Lambda_Aa = 1.0 + R_Aa * (1.0 - N_total / K_Aa)
-  Lambda_aa = 1.0 + R_aa * (1.0 - N_total / K_Aa)
+  Lambda_aa = 1.0 + R_aa * (1.0 - N_total / K_aa)
 
   # Actualizar el tamaño de la población para cada genotipo:
   N_AA = Lambda_AA * N_AA
