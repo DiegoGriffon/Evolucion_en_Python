@@ -77,3 +77,8 @@ plt.show()
 
 # John Maynard Smith. 1982. Evolution and the Theory
 # of Games. Cambridge University Press.
+
+# Deducción de la ecuación dinámica para 
+# haploides en tiempo discreto:
+
+# https://n9.cl/ds6qa
